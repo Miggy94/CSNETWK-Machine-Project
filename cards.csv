@@ -1,0 +1,24 @@
+# FORMAT EXAMPLE ONLY (Age I, 3-player set). Replace with your full export of the Card Database sheet.
+# Lists inside a field use | ; effects are separated by ; ; chain_from may list several cards with |
+# name,age,color,cost,effects,chain_from,count@3,count@4,count@5,count@6,count@7
+Lumber Yard,1,BROWN,,res:WOOD,,1,1,0,0,0
+Stone Pit,1,BROWN,,res:STONE,,1,1,0,0,0
+Clay Pool,1,BROWN,,res:CLAY,,1,1,0,0,0
+Ore Vein,1,BROWN,,res:ORE,,1,1,0,0,0
+Clay Pit,1,BROWN,coins=1,rc:CLAY/ORE,,1,1,0,0,0
+Timber Yard,1,BROWN,coins=1,rc:WOOD/STONE,,1,1,0,0,0
+Loom,1,GREY,,res:TEXTILE,,1,1,0,0,0
+Glassworks,1,GREY,,res:GLASS,,1,1,0,0,0
+Press,1,GREY,,res:PAPYRUS,,1,1,0,0,0
+Baths,1,BLUE,STONE,vp:3,,1,1,0,0,0
+Altar,1,BLUE,,vp:2,,1,1,0,0,0
+Theater,1,BLUE,,vp:2,,1,1,0,0,0
+Marketplace,1,YELLOW,,disc:MANU:LR,,1,1,0,0,0
+East Trading Post,1,YELLOW,,disc:RAW:R,,1,1,0,0,0
+West Trading Post,1,YELLOW,,disc:RAW:L,,1,1,0,0,0
+Stockade,1,RED,WOOD,shield:1,,1,1,0,0,0
+Barracks,1,RED,ORE,shield:1,,1,1,0,0,0
+Guard Tower,1,RED,CLAY,shield:1,,1,1,0,0,0
+Apothecary,1,GREEN,TEXTILE,sci:COMPASS,,1,1,0,0,0
+Workshop,1,GREEN,GLASS,sci:GEAR,,1,1,0,0,0
+Scriptorium,1,GREEN,PAPYRUS,sci:TABLET,,1,1,0,0,0
